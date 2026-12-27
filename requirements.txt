@@ -1,0 +1,7 @@
+fastapi==0.168.5
+uvicorn==0.58.0
+websockets==15.0.1
+amqtt==0.11.3
+paho-mqtt==2.1.0
+openpyxl==3.1.5
+pymodbus==3.8.6
